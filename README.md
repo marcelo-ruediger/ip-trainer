@@ -19,7 +19,7 @@ npm run dev
 
 ## Features
 
--   **PWA**: Install as native app, works offline
+-   **PWA**: Install as app, works offline
 -   **Practice Modes**: Generate problems or input addresses
 -   **Real-time Validation**: Color-coded feedback
 -   **IPv4 & IPv6**: All address types and calculations
